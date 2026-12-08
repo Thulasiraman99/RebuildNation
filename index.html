@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="REBUILD NATION — International metals sourcing, trading and export from India.">
+<meta name="theme-color" content="#071525">
+<title>REBUILD NATION | International Metals Trading</title>
+<style>
+:root{--navy:#071525;--navy2:#0d2238;--gold:#c9a45c;--gold2:#f0d69a;--ink:#eaf0f5;--muted:#9aabba;--line:rgba(201,164,92,.25);--panel:#10263d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(7,21,37,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:1.5px}.brand small{display:block;color:var(--gold);font-size:9px;letter-spacing:3px;margin-top:3px}.crest{width:44px;height:44px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:25px;box-shadow:inset 0 0 15px #c9a45c22}.links{display:flex;gap:27px;color:#c6d0d9;font-size:13px}.links a:hover{color:var(--gold2)}.navbtn{display:none;background:none;color:var(--gold);border:1px solid var(--line);padding:8px 12px;border-radius:8px}
+.hero{position:relative;overflow:hidden;padding:92px 0 80px;background:radial-gradient(ellipse at 78% 35%,#b88b3a22,transparent 34%),linear-gradient(115deg,#071525 20%,#0b2035 100%);border-bottom:1px solid var(--line)}
+.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #c9a45c18;border-radius:50%;right:-120px;top:-120px;box-shadow:0 0 0 45px #c9a45c08,0 0 0 95px #c9a45c06}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;position:relative;z-index:1}.eyebrow{color:var(--gold2);font-size:11px;letter-spacing:3px;text-transform:uppercase}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.03;margin:18px 0;color:#fff;letter-spacing:-2px}.hero h1 span{color:var(--gold2)}.hero p{max-width:570px;color:#b6c4d1;line-height:1.8;font-size:16px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:4px;font-weight:750;font-size:13px;letter-spacing:.4px;border:1px solid var(--gold);cursor:pointer}.primary{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#101b28}.secondary{color:var(--gold2);background:transparent}.hero-art{min-height:330px;display:grid;place-items:center;perspective:900px}.metal-stage{width:min(100%,440px);height:260px;position:relative;display:grid;place-items:center}.metal-bar{width:310px;height:76px;position:relative;transform-style:preserve-3d;transform:rotateX(-18deg) rotateY(-28deg);animation:float 5s ease-in-out infinite;filter:drop-shadow(0 25px 22px #0009)}.metal-bar .top{position:absolute;inset:0;background:linear-gradient(180deg,#f2e4c4,#aeb6bd 42%,#687684);transform:translateZ(22px);border:1px solid #f7e6bd}.metal-bar .front{position:absolute;left:0;right:0;top:76px;height:44px;background:linear-gradient(90deg,#5d6872,#d2d5d4 35%,#77818a);transform:rotateX(-90deg);transform-origin:top;border:1px solid #9ca5a9}.metal-bar .side{position:absolute;right:-44px;top:0;width:44px;height:76px;background:linear-gradient(90deg,#87929a,#4e5a66);transform:rotateY(90deg);transform-origin:left;border:1px solid #aeb6bd}.bar-label{position:absolute;z-index:2;color:#24303a;font-size:11px;letter-spacing:3px;font-weight:900;transform:translateZ(24px);text-shadow:0 1px #fff8}
+@keyframes float{0%,100%{transform:translateY(0) rotateX(-18deg) rotateY(-28deg)}50%{transform:translateY(-16px) rotateX(-12deg) rotateY(-8deg)}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:38px;max-width:570px}.stat{border-left:2px solid var(--gold);padding:4px 13px}.stat strong{display:block;color:#fff;font-size:22px}.stat span{color:var(--muted);font-size:11px;letter-spacing:1px;text-transform:uppercase}
+section{padding:76px 0}.section-head{max-width:690px;margin-bottom:32px}.section-head .eyebrow{margin-bottom:12px}.section-head h2{font-size:clamp(28px,4vw,42px);margin:0 0 12px}.section-head p{color:var(--muted);line-height:1.7;margin:0}.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.cat{background:linear-gradient(145deg,#122c45,#0c1e31);border:1px solid var(--line);padding:23px 20px;border-radius:7px;min-height:170px;transition:.25s;cursor:pointer}.cat:hover,.cat.active{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 15px 35px #0003}.cat-icon{font-size:28px;color:var(--gold2)}.cat h3{margin:17px 0 6px;font-size:18px}.cat p{margin:0;color:var(--muted);font-size:12px;line-height:1.5}.products-area{background:#091a2b;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:20px}.toolbar h3{margin:0;font-size:21px}.search{background:#10263d;border:1px solid var(--line);color:#fff;border-radius:4px;padding:11px 13px;width:min(260px,55%);outline:none}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.product{background:#10263d;border:1px solid #c9a45c22;border-radius:6px;padding:20px;display:flex;flex-direction:column;min-height:185px}.product .tag{font-size:10px;color:var(--gold2);letter-spacing:1.8px;text-transform:uppercase}.product h4{font-size:17px;margin:12px 0 8px}.product p{font-size:12px;line-height:1.6;color:var(--muted);margin:0 0 17px;flex:1}.product button{background:none;border:0;border-top:1px solid var(--line);padding:13px 0 0;text-align:left;color:var(--gold2);font-weight:750;cursor:pointer}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px;align-items:center}.about-card{border:1px solid var(--line);background:linear-gradient(145deg,#132d46,#091a2b);padding:30px;border-radius:7px}.about-card .crest{width:68px;height:68px;font-size:35px;margin-bottom:18px}.about-card h3{font-size:23px;margin:0 0 10px}.about-card p,.about-copy p{color:var(--muted);line-height:1.8}.about-copy h2{font-size:clamp(28px,4vw,40px);margin:10px 0}.pill-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.pill{border:1px solid var(--line);color:var(--gold2);padding:8px 11px;border-radius:3px;font-size:11px}
+.process{background:linear-gradient(120deg,#0d2238,#081827)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{border-top:2px solid var(--gold);padding:18px 15px;background:#10263d66}.step b{font-size:11px;color:var(--gold2);letter-spacing:2px}.step h3{margin:12px 0 7px;font-size:17px}.step p{margin:0;color:var(--muted);font-size:12px;line-height:1.6}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact-box{background:#10263d;border:1px solid var(--line);padding:25px;border-radius:6px}.contact-box p{color:var(--muted);line-height:1.7}.contact-link{display:inline-block;margin-top:12px;color:var(--gold2);font-weight:700}.contact-form{display:grid;gap:11px}.contact-form input,.contact-form textarea{width:100%;background:#091a2b;border:1px solid #c9a45c44;color:white;padding:13px;border-radius:3px;font:inherit}.contact-form textarea{min-height:110px;resize:vertical}.contact-form button{background:var(--gold);color:#101b28;border:0;padding:14px;font-weight:850;border-radius:3px;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.modal{position:fixed;inset:0;background:#000b;z-index:50;display:none;place-items:center;padding:18px}.modal.show{display:grid}.modal-card{width:min(520px,100%);background:#10263d;border:1px solid var(--gold);padding:27px;border-radius:7px;position:relative}.modal-card h3{margin:0 0 10px;font-size:24px}.modal-card p{color:var(--muted);line-height:1.7}.close{position:absolute;right:14px;top:10px;background:none;border:0;color:#fff;font-size:25px;cursor:pointer}
+@media(max-width:800px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:65px 0}.hero-art{min-height:250px}.categories{grid-template-columns:repeat(2,1fr)}.product-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.links{display:none;position:absolute;top:76px;left:0;right:0;background:#071525;padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.navbtn{display:block}}
+@media(max-width:480px){.product-grid{grid-template-columns:1fr}.stats{gap:5px}.stat strong{font-size:18px}.stat span{font-size:9px}.metal-bar{transform:scale(.78) rotateX(-18deg) rotateY(-28deg)}.toolbar{align-items:flex-start;flex-direction:column}.search{width:100%}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="crest">♌</span><span>REBUILD NATION<small>INTERNATIONAL TRADING</small></span></a>
+<button class="navbtn" id="menuBtn" aria-label="Open menu">MENU</button>
+<nav class="links" id="navLinks"><a href="#home">HOME</a><a href="#metals">METALS</a><a href="#about">ABOUT</a><a href="#process">OUR PROCESS</a><a href="#contact">CONTACT</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Global sourcing • Responsible trade • India</div><h1>Building value.<br><span>Connecting</span> markets.</h1>
+<p>REBUILD NATION is an India-based international trading company focused on sourcing and supplying metal products and materials to business partners across global markets.</p>
+<div class="actions"><a class="btn primary" href="#metals">EXPLORE METALS</a><a class="btn secondary" href="#contact">SEND AN ENQUIRY</a></div>
+<div class="stats"><div class="stat"><strong>Since 2010</strong><span>Trading experience</span></div><div class="stat"><strong>21</strong><span>Export markets*</span></div><div class="stat"><strong>9</strong><span>Import markets*</span></div></div>
+</div>
+<div class="hero-art"><div class="metal-stage"><div class="metal-bar"><div class="top"></div><div class="front"></div><div class="side"></div><div class="bar-label">REBUILD NATION</div></div></div></div>
+</div></section>
+<section id="metals"><div class="wrap"><div class="section-head"><div class="eyebrow">Our product divisions</div><h2>Metals & materials</h2><p>Explore our current metals portfolio. Select a division to view the product range and send a direct enquiry.</p></div>
+<div class="categories" id="categories">
+<div class="cat active" data-cat="Copper"><div class="cat-icon">◈</div><h3>Copper</h3><p>Scrap, wire, pipes, strips and refined forms</p></div>
+<div class="cat" data-cat="Aluminium"><div class="cat-icon">▱</div><h3>Aluminium</h3><p>Scrap grades, alloys and primary forms</p></div>
+<div class="cat" data-cat="Brass"><div class="cat-icon">◆</div><h3>Brass</h3><p>Brass scrap and semi-finished materials</p></div>
+<div class="cat" data-cat="Steel"><div class="cat-icon">▰</div><h3>Steel & Stainless Steel</h3><p>Ferrous and stainless steel categories</p></div>
+</div></div></section>
+<section class="products-area"><div class="wrap"><div class="toolbar"><h3 id="productTitle">Copper products</h3><input class="search" id="search" placeholder="Search products..." aria-label="Search products"></div><div class="product-grid" id="productGrid"></div></div></section>
+<section id="about"><div class="wrap about-grid"><div class="about-card"><div class="crest">♌</div><h3>REBUILD NATION</h3><div class="eyebrow">India • International trade</div><p>Connecting suppliers and buyers through dependable global trade relationships.</p></div><div class="about-copy"><div class="eyebrow">About our company</div><h2>Trade built on trust and consistency.</h2><p>Since 2010, REBUILD NATION has worked across international markets, building sourcing relationships and supporting import and export requirements. Our focus is clear communication, product understanding and reliable coordination from enquiry to shipment.</p><p>We work with customers and suppliers to understand specifications, quality expectations, documentation and delivery requirements before confirming each transaction.</p><div class="pill-row"><span class="pill">Established 2010</span><span class="pill">21 Export Countries*</span><span class="pill">9 Import Countries*</span><span class="pill">India Headquarters</span></div></div></div></section>
+<section class="process" id="process"><div class="wrap"><div class="section-head"><div class="eyebrow">How we work</div><h2>From enquiry to shipment</h2><p>A clear, coordinated process for every trading requirement.</p></div><div class="steps"><div class="step"><b>01 / ENQUIRY</b><h3>Understand</h3><p>We review product, grade, quantity, destination and required specifications.</p></div><div class="step"><b>02 / SOURCING</b><h3>Coordinate</h3><p>We identify suitable sourcing options and align commercial requirements.</p></div><div class="step"><b>03 / CONFIRMATION</b><h3>Verify</h3><p>Specifications, pricing, payment terms and shipment details are agreed in writing.</p></div><div class="step"><b>04 / DELIVERY</b><h3>Ship</h3><p>We coordinate documentation and shipment milestones with the parties involved.</p></div></div></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Start a conversation</div><h2>Discuss your requirement</h2><p>Share the material, grade, quantity and destination. Our team can review your enquiry.</p></div><div class="contact-grid"><div class="contact-box"><h3>International Trading Desk</h3><p>For product enquiries, sourcing requests and export or import discussions, send us your requirement with the relevant specifications.</p><p><strong>Headquarters:</strong> India</p><p><strong>Company:</strong> REBUILD NATION</p><a class="contact-link" href="mailto:info@rebuildnation.com">Email: info@rebuildnation.com</a><p style="font-size:11px">Replace this sample email with your confirmed business email before publishing.</p></div><div class="contact-box"><form class="contact-form" id="enquiryForm"><input id="name" required placeholder="Your name"><input id="email" type="email" required placeholder="Your email"><input id="company" placeholder="Company name"><textarea id="message" required placeholder="Product, grade, quantity, destination and your requirements"></textarea><button type="submit">PREPARE ENQUIRY EMAIL</button></form></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> REBUILD NATION. All rights reserved.</span><span>*Company figures are as provided by the company.</span></div></footer>
+<div class="modal" id="modal"><div class="modal-card"><button class="close" id="closeModal" aria-label="Close">×</button><div class="eyebrow">Product enquiry</div><h3 id="modalTitle"></h3><p id="modalText"></p><a class="btn primary" id="modalEmail" href="#contact">MAKE AN ENQUIRY</a></div></div>
+<script>
+const catalog={
+Copper:[
+["Copper Armature Scrap","Copper-bearing armature scrap, subject to grade and inspection."],
+["Copper Millberry Wire","Clean, bright copper wire supplied to agreed specifications."],
+["Copper Brunt Transformer Strips","Copper transformer strip material for industrial requirements."],
+["Copper Railway Wire","Copper wire recovered from railway electrical applications."],
+["Copper AC Pipes","Copper air-conditioning pipes and tubing."],
+["Copper Ingots","Copper ingots for industrial and manufacturing use."]
+],
+Aluminium:[
+["Aluminium Tense Scrap","Aluminium scrap grade; confirm alloy and contamination limits."],
+["Aluminium Taint / Tabor","Mixed aluminium scrap grades subject to agreed specification."],
+["Aluminium UBC","Used beverage can scrap, baled or prepared as agreed."],
+["Aluminium Extrusion Scrap","Aluminium extrusion scrap for recycling."],
+["Aluminium Ingots","Primary or secondary aluminium ingots by specification."],
+["Aluminium Alloy Scrap","Alloy-specific aluminium scrap subject to analysis."]
+],
+Brass:[
+["Brass Honey Scrap","Brass scrap grade subject to composition and inspection."],
+["Brass Mixed Scrap","Mixed brass scrap with grade and impurity limits to be agreed."],
+["Brass Ingots","Brass ingots produced to agreed alloy specifications."]
+],
+Steel:[
+["Stainless Steel 304","Stainless steel scrap or material, grade 304."],
+["Stainless Steel 316","Stainless steel scrap or material, grade 316."],
+["Stainless Steel 430","Ferritic stainless steel grade 430."],
+["Mild Steel Scrap","Ferrous scrap for recycling and industrial use."],
+["HMS 1 & 2","Heavy melting steel scrap, grades and ratio as agreed."],
+["Steel Billets","Steel billets for downstream manufacturing."]
+]};
+let active="Copper";
+const grid=document.getElementById("productGrid"), search=document.getElementById("search");
+function render(){document.getElementById("productTitle").textContent=active+" products";let q=search.value.toLowerCase();let rows=catalog[active].filter(x=>(x[0]+" "+x[1]).toLowerCase().includes(q));grid.innerHTML=rows.map((x,i)=>`<article class="product"><span class="tag">${active} division</span><h4>${x[0]}</h4><p>${x[1]}</p><button data-index="${i}" data-name="${x[0]}">VIEW DETAILS & ENQUIRE →</button></article>`).join("")||'<p style="color:#9aabba">No matching products found.</p>';grid.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>showProduct(b.dataset.name)))}
+document.querySelectorAll(".cat").forEach(c=>c.addEventListener("click",()=>{active=c.dataset.cat;document.querySelectorAll(".cat").forEach(x=>x.classList.toggle("active",x===c));search.value="";render()}));
+search.addEventListener("input",render);
+function showProduct(name){document.getElementById("modalTitle").textContent=name;document.getElementById("modalText").textContent="Tell us your required grade, quantity, destination and target shipment terms. We will review the specifications with you.";document.getElementById("modal").classList.add("show");document.getElementById("modalEmail").href="mailto:info@rebuildnation.com?subject="+encodeURIComponent("Enquiry: "+name)+"&body="+encodeURIComponent("Product: "+name+"\nPlease share your grade, quantity and destination.");}
+document.getElementById("closeModal").onclick=()=>document.getElementById("modal").classList.remove("show");
+document.getElementById("modal").addEventListener("click",e=>{if(e.target.id==="modal")e.currentTarget.classList.remove("show")});
+document.getElementById("menuBtn").onclick=()=>document.getElementById("navLinks").classList.toggle("open");
+document.querySelectorAll("#navLinks a").forEach(a=>a.onclick=()=>document.getElementById("navLinks").classList.remove("open"));
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("enquiryForm").addEventListener("submit",e=>{e.preventDefault();let body=`Name: ${name.value}\nEmail: ${email.value}\nCompany: ${company.value}\n\nRequirement:\n${message.value}`;location.href="mailto:info@rebuildnation.com?subject="+encodeURIComponent("Website Enquiry - REBUILD NATION")+"&body="+encodeURIComponent(body)});
+render();
+</script>
+</body></html>
